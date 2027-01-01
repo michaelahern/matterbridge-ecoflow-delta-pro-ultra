@@ -41,7 +41,7 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "mqtt": "~5.16",
+    "mqtt": "~5.18",
     "zod": "^4"
   },
   "devDependencies": {
